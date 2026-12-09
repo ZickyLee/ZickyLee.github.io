@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F5F1E8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%234D613C'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-size='34' fill='%23F4CBD6'%3EZ%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Ziqi Li's academic homepage: applied cryptography, trust in AI, music, education, contact, and selected publication.">
+<title>李子琪·学术主页</title>
+<meta name="application-name" content="李子琪·学术主页">
+<meta name="apple-mobile-web-app-title" content="李子琪·学术主页">
+<style>
+:root{
+  --pink:oklch(0.875 0.047 1.36);
+  --moss:oklch(0.46578 0.06195 131.52);
+  --paper:oklch(0.968 0.012 90);
+  --ink:oklch(0.33832 0.04344 138.69);
+  --muted:oklch(0.46 0.035 132);
+  --light:oklch(0.97627 0.01209 4.74);
+  --line:oklch(0.33832 0.04344 138.69 / .18);
+  --glass-border:oklch(0.99 0.01 90 / .72);
+  --pink-glass:oklch(0.875 0.047 1.36 / .46);
+  --serif:"Iowan Old Style","Baskerville","Noto Serif CJK SC","Source Han Serif SC","Songti SC","STSong",serif;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --gutter:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{min-width:320px;min-height:100dvh;overflow-x:hidden;background:radial-gradient(circle at 92% 3%,oklch(0.875 0.047 1.36 / .48),transparent 32rem),radial-gradient(circle at 0 72%,oklch(0.46578 0.06195 131.52 / .10),transparent 32rem),var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+button,a{-webkit-tap-highlight-color:transparent}
+button{font:inherit;cursor:pointer}
+a{color:inherit;text-decoration:none}
+svg{display:block;max-width:100%}
+::selection{background:var(--pink);color:var(--ink)}
+:focus-visible{outline:3px solid var(--pink);outline-offset:4px}
+.shell{width:min(calc(100% - 2 * var(--gutter)),1240px);margin-inline:auto}
+.skip-link{position:fixed;left:16px;top:12px;z-index:100;padding:10px 16px;border-radius:12px;background:var(--light);transform:translateY(-160%);transition:transform .2s ease-out}
+.skip-link:focus{transform:translateY(0)}
+.site-header{position:relative;z-index:10;width:min(calc(100% - 24px),1240px);margin:12px auto 0;border:1px solid var(--glass-border);border-radius:24px;background:oklch(0.968 0.012 90 / .64);-webkit-backdrop-filter:blur(24px) saturate(1.3);backdrop-filter:blur(24px) saturate(1.3);box-shadow:0 12px 36px oklch(0.33832 0.04344 138.69 / .09)}
+.header-inner{height:68px;padding:0 14px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;min-height:48px}
+.brand-mark{width:36px;height:36px;display:grid;place-items:center;flex:none;border:1px solid oklch(0.46578 0.06195 131.52 / .32);border-radius:50%;background:var(--pink-glass);box-shadow:inset 0 1px 0 oklch(0.99 0.01 90 / .62);font-family:var(--serif);font-size:19px}
+.brand-copy{display:grid;line-height:1.1}
+.brand-name{font-family:var(--serif);font-size:17px;letter-spacing:.04em}
+.brand-sub{margin-top:5px;font-size:9px;letter-spacing:.16em}
+.header-note{display:none;align-items:center;gap:9px;color:var(--muted);font-size:12px;letter-spacing:.08em}
+.header-note::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--moss);box-shadow:0 0 0 5px oklch(0.46578 0.06195 131.52 / .09)}
+.profile{padding:34px 0 32px}
+.hero-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(100px,.62fr);grid-template-areas:"heading portrait" "facts facts" "bio bio";column-gap:16px;align-items:start}
+.hero-primary,.hero-aside{display:contents;min-width:0}
+.intro-heading{grid-area:heading}
+.eyebrow{display:none;align-items:center;gap:12px;color:var(--muted);font-size:12px;font-weight:650;line-height:1.4;letter-spacing:.14em;text-transform:uppercase}
+.eyebrow::before{content:"";width:30px;height:1px;background:var(--moss)}
+.hero-name{margin-top:0;font-family:var(--serif);font-size:clamp(46px,13vw,64px);font-weight:500;line-height:.96;letter-spacing:-.055em}
+.hero-subtitle{max-width:30ch;margin-top:12px;color:var(--moss);font-family:var(--serif);font-size:clamp(18px,4.8vw,26px);line-height:1.3}
+.portrait-wrap{position:relative;isolation:isolate;grid-area:portrait;align-self:start;justify-self:end;width:100%;max-width:220px;margin:0;padding:0}
+.portrait-wrap::before{display:none}
+.photo-frame{position:relative;isolation:isolate;width:100%;aspect-ratio:4/4.6;overflow:hidden;border:0;border-radius:0;background:transparent;box-shadow:none}
+.photo-frame::before,.photo-frame::after{display:none}
+.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 4%,#000 96%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 4%,#000 96%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 4%,#000 96%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 4%,#000 96%,transparent 100%);mask-composite:intersect;mask-repeat:no-repeat;mask-size:100% 100%}
+.quick-info{grid-area:facts;display:grid;grid-template-columns:minmax(0,1fr);gap:10px;width:100%;max-width:980px;margin-top:24px}
+.info-card{position:relative;overflow:hidden;min-width:0;padding:14px 15px;border:1px solid var(--glass-border);border-radius:19px 22px 20px 23px;background:linear-gradient(135deg,oklch(0.97 0.012 90 / .64),oklch(0.875 0.047 1.36 / .22));-webkit-backdrop-filter:blur(20px) saturate(1.25);backdrop-filter:blur(20px) saturate(1.25);box-shadow:inset 0 1px 0 oklch(0.99 0.01 90 / .52),0 9px 24px oklch(0.33832 0.04344 138.69 / .06)}
+.info-card::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 0 0,oklch(0.99 0.01 90 / .26),transparent 38%);pointer-events:none}
+.info-card>*{position:relative}
+.edu-level,.contact-label{color:var(--muted);font-size:12px;font-weight:650;line-height:1.4;letter-spacing:.08em;text-transform:uppercase}
+.edu-school{margin-top:5px;font-family:var(--serif);font-size:18px;font-weight:550;line-height:1.28}
+.edu-detail{margin-top:4px;color:var(--muted);font-size:12px;line-height:1.5}
+.contact-panel{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 14px;padding:12px 14px;border-radius:19px 22px 20px 23px}
+.contact-copy{min-width:0}
+.email-address{display:block;margin-top:2px;font-family:var(--serif);font-size:18px;line-height:1.35;overflow-wrap:anywhere}
+.bio{grid-area:bio;margin-top:24px}
+.intro-copy{max-width:68ch;color:var(--muted);font-family:"Helvetica Neue",Arial,"Noto Sans CJK SC",sans-serif;font-size:16px;line-height:1.75}
+.intro-copy+p{margin-top:12px}
+.interests{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;list-style:none}
+.interests li{padding:6px 11px;border:1px solid oklch(0.46578 0.06195 131.52 / .15);border-radius:999px;background:oklch(0.875 0.047 1.36 / .34);font-size:12px;line-height:1.5;letter-spacing:.02em;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.current-focus{max-width:440px;margin-top:28px;padding-top:18px;border-top:1px solid var(--line)}
+.focus-label{color:var(--muted);font-size:12px;font-weight:650;line-height:1.4;letter-spacing:.12em;text-transform:uppercase}
+.focus-text{margin-top:7px;color:var(--moss);font-family:var(--serif);font-size:clamp(20px,2.2vw,25px);line-height:1.4}
+.btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:9px 14px;border:1px solid oklch(0.46578 0.06195 131.52 / .58);border-radius:15px;background:var(--moss);color:var(--light);font-size:12px;font-weight:650;letter-spacing:.035em;box-shadow:0 7px 18px oklch(0.33832 0.04344 138.69 / .08),inset 0 1px 0 oklch(0.99 0.01 90 / .18);transition:transform .18s ease-out,background-color .18s ease-out}
+.btn:hover{transform:translateY(-2px);background:var(--ink)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn svg{width:16px;height:16px}
+.btn-secondary{border-color:var(--glass-border);background:oklch(0.97 0.012 90 / .46);color:var(--ink);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.btn-secondary:hover{background:var(--pink-glass)}
+.publication{max-width:980px;margin-top:42px;padding:26px 22px;border:1px solid var(--glass-border);border-radius:28px;background:oklch(0.97 0.012 90 / .56);-webkit-backdrop-filter:blur(24px) saturate(1.2);backdrop-filter:blur(24px) saturate(1.2);box-shadow:0 18px 50px oklch(0.33832 0.04344 138.69 / .09),inset 0 1px 0 oklch(0.99 0.01 90 / .50)}
+.pub-top{display:flex;align-items:center;justify-content:space-between;gap:16px;color:var(--muted);font-size:12px;font-weight:650;letter-spacing:.12em}
+.pub-index{display:grid;place-items:center;width:30px;height:30px;flex:none;border-radius:50%;background:var(--pink-glass);color:var(--ink);font-family:var(--serif);font-size:13px;letter-spacing:0}
+.pub-title{margin-top:14px;font-family:var(--serif);font-size:clamp(20px,5vw,26px);font-weight:600;line-height:1.42;letter-spacing:-.012em}
+.pub-authors{margin-top:12px;color:var(--muted);font-size:12px;line-height:1.75}
+.pub-authors strong{color:var(--ink);font-weight:700}
+.pub-journal{margin-top:8px;color:var(--muted);font-family:var(--serif);font-size:14px;line-height:1.65}
+.pub-doi{margin-top:4px;color:var(--muted);font-size:12px;letter-spacing:.025em}
+.pub-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.page-footer{padding:0 0 22px}
+.footer-inner{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:8px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;letter-spacing:.06em}
+.footer-email{color:var(--moss);font-family:var(--serif);font-size:15px;line-height:1.5;letter-spacing:.02em;overflow-wrap:anywhere}
+.toast{position:fixed;left:50%;bottom:24px;z-index:50;max-width:calc(100% - 32px);padding:11px 18px;border:1px solid oklch(0.97627 0.01209 4.74 / .22);border-radius:999px;background:oklch(0.33832 0.04344 138.69 / .90);color:var(--light);font-size:13px;white-space:nowrap;box-shadow:0 12px 32px oklch(0.2 0.03 130 / .18);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);opacity:0;pointer-events:none;transform:translate(-50%,12px);transition:opacity .2s ease-out,transform .2s ease-out}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (min-width:640px){
+  :root{--gutter:32px}
+  .header-note{display:flex}
+  .eyebrow{display:flex}
+  .hero-layout{grid-template-columns:minmax(0,1fr) 220px;column-gap:32px}
+  .hero-name{margin-top:18px;font-size:clamp(64px,9vw,82px)}
+  .portrait-wrap{margin:35px 0 0}
+  .photo-frame{aspect-ratio:4/4.8;border-radius:0}
+  .quick-info{gap:12px;margin-top:28px}
+  .info-card{padding:13px 17px}
+  .info-card:not(.contact-panel){display:grid;grid-template-columns:150px minmax(0,1fr);column-gap:16px;align-items:center}
+  .info-card:not(.contact-panel) .edu-level{grid-row:1/3}
+  .info-card:not(.contact-panel) .edu-school{margin-top:0}
+  .info-card:not(.contact-panel) .edu-detail{grid-column:2}
+  .edu-school{font-size:20px}
+  .email-address{font-size:20px}
+  .bio{margin-top:26px}
+  .publication{padding:30px}
+  .footer-inner{flex-direction:row;align-items:center;justify-content:flex-start;gap:24px}
+}
+@media (min-width:900px){
+  :root{--gutter:44px}
+  .shell{width:min(calc(100% - 2 * var(--gutter)),980px)}
+  .site-header{width:min(calc(100% - 2 * var(--gutter)),980px)}
+  .site-header .header-inner{padding:0 18px}
+  .hero-subtitle{max-width:none;white-space:nowrap}
+  .profile{padding:48px 0 34px}
+  .hero-layout{grid-template-columns:minmax(0,1fr) 340px;grid-template-areas:"heading portrait" "bio facts";column-gap:clamp(40px,5vw,76px);row-gap:32px;align-items:start}
+  .hero-primary,.hero-aside{display:contents}
+  .hero-aside .bio{margin-top:0}
+  .quick-info{margin-top:0}
+  .info-card:not(.contact-panel){display:block}
+  .info-card:not(.contact-panel) .edu-school{margin-top:5px}
+  .hero-name{font-size:clamp(76px,7.2vw,100px)}
+  .portrait-wrap{align-self:start;justify-self:start;margin:35px 0 0;padding:0}
+  .photo-frame{aspect-ratio:7/8;border-radius:0}
+  .publication{margin-top:54px}
+}
+@media (min-width:1200px){
+  .hero-layout{grid-template-columns:minmax(0,1fr) 360px}
+  .info-card{padding:16px 18px}
+  .edu-school{font-size:21px}
+  .contact-panel{padding:13px 16px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+@media print{
+  body{background:white;color:#222}
+  .site-header{box-shadow:none;background:white}
+  .photo-frame,.portrait-wrap::before{box-shadow:none;filter:none}
+  .btn,.toast{display:none}
+  .info-card,.publication{box-shadow:none}
+}
+</style>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="Back to top">
+      <span class="brand-mark" aria-hidden="true">Z</span>
+      <span class="brand-copy"><span class="brand-name">ZIQI LI</span><span class="brand-sub">ACADEMIC HOMEPAGE</span></span>
+    </a>
+    <span class="header-note">Applied Cryptography · Trust in AI</span>
+  </div>
+</header>
+<main class="profile shell" id="main">
+  <div class="hero-layout">
+    <div class="hero-primary">
+      <section class="intro-heading" aria-labelledby="hero-title">
+        <p class="eyebrow">Ziqi Li · Academic Homepage</p>
+        <h1 class="hero-name" id="hero-title">Ziqi Li</h1>
+        <p class="hero-subtitle">Applied Cryptography · Trust in AI</p>
+      </section>
+      <section class="quick-info" aria-label="Education and contact">
+        <article class="info-card">
+          <p class="edu-level">Master's · 2027 Cohort</p>
+          <h2 class="edu-school">Peking University</h2>
+          <p class="edu-detail">School of Software &amp; Microelectronics</p>
+        </article>
+        <article class="info-card">
+          <p class="edu-level">Undergraduate · 2023 Cohort</p>
+          <h2 class="edu-school">Northwestern Polytechnical University</h2>
+          <p class="edu-detail">School of Cybersecurity</p>
+        </article>
+        <div class="info-card contact-panel">
+          <div class="contact-copy">
+            <span class="contact-label">Email</span>
+            <a class="email-address" href="mailto:zickylee@163.com">zickylee@163.com</a>
+          </div>
+          <button class="btn btn-secondary copy-email" type="button">Copy Email<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="2"/><path d="M16 8V5H5v11h3"/></svg></button>
+        </div>
+      </section>
+    </div>
+    <aside class="hero-aside" aria-label="Portrait and introduction">
+      <div class="portrait-wrap">
+        <div class="photo-frame">
+          <img class="hero-photo" src="./assets/portrait.jpg" alt="Portrait of Ziqi Li" width="1390" height="1080">
+        </div>
+      </div>
+      <section class="bio" aria-label="About me">
+        <p class="intro-copy">Hi! I’m a master’s student at Peking University, and I completed my undergraduate studies at Northwestern Polytechnical University. My interests lie in applied cryptography and trust in AI. I’m always glad to connect and exchange ideas. Beyond research, music is a big part of my life. If I weren’t doing research, I might have pursued performing in musical theatre.</p>
+        <ul class="interests" aria-label="Research and personal interests">
+          <li>Applied Cryptography</li><li>Trust in AI</li>
+        </ul>
+        <div class="current-focus">
+          <p class="focus-label">Currently exploring</p>
+          <p class="focus-text">Text watermarking for large language models.</p>
+        </div>
+      </section>
+    </aside>
+  </div>
+  <article class="publication" aria-labelledby="pub-title">
+    <div class="pub-top"><span>SELECTED PUBLICATION</span><span class="pub-index">01</span></div>
+    <h2 class="pub-title" id="pub-title">Power Side-channel Leakage Assessment and Chosen-ciphertext Attack on the Decoding Function of Kyber</h2>
+    <p class="pub-authors">QIU Yubo, <strong>LI Ziqi</strong>, YUAN Chaoxuan, ZHOU Zijian, HU Wandi, HU Wei.</p>
+    <p class="pub-journal">Journal of Electronics &amp; Information Technology, 2026, 48(6): 2641-2654.</p>
+    <p class="pub-doi">doi: 10.11999/JEIT251243</p>
+    <div class="pub-actions">
+      <button class="btn btn-secondary copy-citation" type="button">Copy Citation<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="2"/><path d="M16 8V5H5v11h3"/></svg></button>
+    </div>
+  </article>
+</main>
+<footer class="page-footer shell">
+  <div class="footer-inner">
+    <a class="footer-email" href="mailto:zickylee@163.com">Email: zickylee@163.com</a>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
