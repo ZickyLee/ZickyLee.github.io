@@ -8,11 +8,15 @@
 ## 目录结构
 
 ```
-index.html        # 全部内容与样式（内联 <style>）
+index.html        # 全部内容与样式（内联 <style>）+ SEO/社交预览 meta
 src/main.js       # 复制邮箱 / 复制引用（BibTeX 风格引用）的交互
 assets/portrait.jpg  # 头像
+assets/og-card.jpg   # 1200x630 分享预览图（微信/推特/飞书链接卡片用）
+build/og-card.html   # 上面那张预览图的源文件，改完用它重新截图
 .nojekyll         # 关闭 Jekyll 处理，按原样发布静态文件
 ```
+
+分享预览图要改时：编辑 `build/og-card.html`，用浏览器以 1200×630 视口截图后覆盖 `assets/og-card.jpg`（`index.html` 里的 `og:image` 是绝对地址，文件必须叫这个名字）。
 
 ## 本地预览
 
