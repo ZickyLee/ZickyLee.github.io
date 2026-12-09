@@ -114,10 +114,12 @@ svg{display:block;max-width:100%}
 .btn svg{width:16px;height:16px}
 .btn-secondary{border-color:var(--glass-border);background:oklch(0.97 0.012 90 / .46);color:var(--ink);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
 .btn-secondary:hover{background:var(--pink-glass)}
-.publication{max-width:980px;margin-top:42px;padding:26px 22px;border:1px solid var(--glass-border);border-radius:28px;background:oklch(0.97 0.012 90 / .56);-webkit-backdrop-filter:blur(24px) saturate(1.2);backdrop-filter:blur(24px) saturate(1.2);box-shadow:0 18px 50px oklch(0.33832 0.04344 138.69 / .09),inset 0 1px 0 oklch(0.99 0.01 90 / .50)}
+.publications{display:grid;gap:18px;max-width:980px;margin-top:42px}
+.publication{margin-top:0;padding:26px 22px;border:1px solid var(--glass-border);border-radius:28px;background:oklch(0.97 0.012 90 / .56);-webkit-backdrop-filter:blur(24px) saturate(1.2);backdrop-filter:blur(24px) saturate(1.2);box-shadow:0 18px 50px oklch(0.33832 0.04344 138.69 / .09),inset 0 1px 0 oklch(0.99 0.01 90 / .50)}
 .pub-top{display:flex;align-items:center;justify-content:space-between;gap:16px;color:var(--muted);font-size:12px;font-weight:650;letter-spacing:.12em}
 .pub-index{display:grid;place-items:center;width:30px;height:30px;flex:none;border-radius:50%;background:var(--pink-glass);color:var(--ink);font-family:var(--serif);font-size:13px;letter-spacing:0}
 .pub-title{margin-top:14px;font-family:var(--serif);font-size:clamp(20px,5vw,26px);font-weight:600;line-height:1.42;letter-spacing:-.012em}
+.pub-alt{margin-top:7px;color:var(--muted);font-family:var(--serif);font-size:14px;line-height:1.6;letter-spacing:.01em}
 .pub-authors{margin-top:12px;color:var(--muted);font-size:12px;line-height:1.75}
 .pub-authors strong{color:var(--ink);font-weight:700}
 .pub-journal{margin-top:8px;color:var(--muted);font-family:var(--serif);font-size:14px;line-height:1.65}
@@ -164,7 +166,7 @@ svg{display:block;max-width:100%}
   .hero-name{font-size:clamp(76px,7.2vw,100px)}
   .portrait-wrap{align-self:start;justify-self:start;margin:35px 0 0;padding:0}
   .photo-frame{aspect-ratio:7/8;border-radius:0}
-  .publication{margin-top:54px}
+  .publications{margin-top:54px}
 }
 @media (min-width:1200px){
   .hero-layout{grid-template-columns:minmax(0,1fr) 360px}
@@ -239,16 +241,29 @@ svg{display:block;max-width:100%}
       </section>
     </aside>
   </div>
-  <article class="publication" aria-labelledby="pub-title">
-    <div class="pub-top"><span>SELECTED PUBLICATION</span><span class="pub-index">01</span></div>
-    <h2 class="pub-title" id="pub-title">Power Side-channel Leakage Assessment and Chosen-ciphertext Attack on the Decoding Function of Kyber</h2>
-    <p class="pub-authors">QIU Yubo, <strong>LI Ziqi</strong>, YUAN Chaoxuan, ZHOU Zijian, HU Wandi, HU Wei.</p>
-    <p class="pub-journal">Journal of Electronics &amp; Information Technology, 2026, 48(6): 2641-2654.</p>
-    <p class="pub-doi">doi: 10.11999/JEIT251243</p>
-    <div class="pub-actions">
-      <button class="btn btn-secondary copy-citation" type="button">Copy Citation<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="2"/><path d="M16 8V5H5v11h3"/></svg></button>
-    </div>
-  </article>
+  <section class="publications" aria-label="Publications and software">
+    <article class="publication" aria-labelledby="pub-title">
+      <div class="pub-top"><span>SELECTED PUBLICATION</span><span class="pub-index">01</span></div>
+      <h2 class="pub-title" id="pub-title">Power Side-channel Leakage Assessment and Chosen-ciphertext Attack on the Decoding Function of Kyber</h2>
+      <p class="pub-authors">QIU Yubo, <strong>LI Ziqi</strong>, YUAN Chaoxuan, ZHOU Zijian, HU Wandi, HU Wei.</p>
+      <p class="pub-journal">Journal of Electronics &amp; Information Technology, 2026, 48(6): 2641-2654.</p>
+      <p class="pub-doi">doi: 10.11999/JEIT251243</p>
+      <div class="pub-actions">
+        <button class="btn btn-secondary copy-citation" type="button" data-cite="QIU Yubo, LI Ziqi, YUAN Chaoxuan, ZHOU Zijian, HU Wandi, HU Wei. Power Side-channel Leakage Assessment and Chosen-ciphertext Attack on the Decoding Function of Kyber[J]. Journal of Electronics &amp; Information Technology, 2026, 48(6): 2641-2654. doi: 10.11999/JEIT251243">Copy Citation<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="2"/><path d="M16 8V5H5v11h3"/></svg></button>
+      </div>
+    </article>
+    <article class="publication" aria-labelledby="soft-title">
+      <div class="pub-top"><span>SOFTWARE COPYRIGHT</span><span class="pub-index">02</span></div>
+      <h2 class="pub-title" id="soft-title">Fully Traffic-Driven Automated Vulnerability Discovery System for Large Language Models</h2>
+      <p class="pub-alt">全流量驱动的大模型自动化漏洞挖掘系统 · V1.0</p>
+      <p class="pub-authors">Developed by <strong>LI Ziqi</strong> with the vulnerability-discovery team at Northwestern Polytechnical University.</p>
+      <p class="pub-journal">Software copyright registration, China Copyright Protection Center · Northwestern Polytechnical University.</p>
+      <p class="pub-doi">Registration No. 2026SR0266528 (软著登字第17480809号) · 10 February 2026</p>
+      <div class="pub-actions">
+        <button class="btn btn-secondary copy-citation" type="button" data-cite="西北工业大学. 全流量驱动的大模型自动化漏洞挖掘系统 V1.0: 2026SR0266528[CP]. 2026-02-10.">Copy Citation<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="2"/><path d="M16 8V5H5v11h3"/></svg></button>
+      </div>
+    </article>
+  </section>
 </main>
 <footer class="page-footer shell">
   <div class="footer-inner">

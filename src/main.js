@@ -1,8 +1,6 @@
 const toast = document.querySelector('.toast');
 let toastTimer;
 
-const citation = 'QIU Yubo, LI Ziqi, YUAN Chaoxuan, ZHOU Zijian, HU Wandi, HU Wei. Power Side-channel Leakage Assessment and Chosen-ciphertext Attack on the Decoding Function of Kyber[J]. Journal of Electronics & Information Technology, 2026, 48(6): 2641-2654. doi: 10.11999/JEIT251243';
-
 function showToast(message) {
   toast.textContent = message;
   toast.classList.add('show');
@@ -30,7 +28,10 @@ document.querySelector('.copy-email').addEventListener('click', async () => {
   showToast('Email address copied');
 });
 
-document.querySelector('.copy-citation').addEventListener('click', async () => {
-  await copyText(citation);
-  showToast('Citation copied');
+// 每条目的引用文本放在按钮的 data-cite 上：以后新增卡片不必再改这段逻辑
+document.querySelectorAll('.copy-citation').forEach((btn) => {
+  btn.addEventListener('click', async () => {
+    await copyText(btn.dataset.cite);
+    showToast('Citation copied');
+  });
 });

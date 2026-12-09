@@ -45,6 +45,6 @@ git push
 | 教育经历卡片 | `index.html` 中 `.quick-info` 里的两个 `.info-card` |
 | 邮箱 | 出现 `zickylee@163.com` 的三处 + `src/main.js` 的复制逻辑 |
 | 个人简介、兴趣标签 | `.bio` 内的 `.intro-copy` / `.interests` |
-| 论文条目 | `index.html` 的 `<article class="publication">` |
-| 引用文本 | `src/main.js` 里的 `citation` 常量 |
+| 论文 / 软著条目 | `index.html` 的 `<section class="publications">` 里，每条一个 `<article class="publication">`，编号在 `.pub-index` |
+| 引用文本 | 每条「Copy Citation」按钮上的 `data-cite` 属性（不需要改 `src/main.js`） |
 | 配色 | `index.html` 顶部 `:root` 变量（`--pink` / `--moss` / `--paper` / `--ink`） |
